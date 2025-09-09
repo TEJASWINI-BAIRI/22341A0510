@@ -1,0 +1,73 @@
+/* src/App.css */
+
+body {
+  background: #e6f0ff; /* Soft light blue background */
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #1a237e; /* Deep indigo for text */
+}
+
+.MuiContainer-root {
+  margin-top: 30px !important;
+}
+
+.MuiPaper-root {
+  background: #ffffffcc; 
+  padding: 24px !important;
+  margin-bottom: 24px !important;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgb(26 39 126 / 0.12); 
+}
+
+.MuiButton-root {
+  margin-top: 16px !important;
+  margin-right: 16px !important;
+  background: #3949ab; 
+  color: white;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.MuiButton-root:hover {
+  background: #273a8a; 
+}
+
+.MuiTypography-root.error {
+  color: #d32f2f;
+  margin-top: 8px;
+  font-weight: 700;
+}
+
+.MuiTable-root {
+  background: #f9f9fc; 
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(26 39 126 / 0.08);
+}
+
+.MuiTableCell-root {
+  font-size: 1rem;
+  padding: 12px 16px;
+  color: #2c387e; 
+  border-bottom: 1px solid #c5cae9; 
+}
+
+.MuiTableRow-root:hover {
+  background-color: #e8eaf6; 
+}
+
+form {
+  margin-bottom: 24px;
+}
+
+.MuiTextField-root {
+  background-color: #f5f7ff; 
+  border-radius: 6px;
+}
+
+.MuiInputLabel-root {
+  color: #3949ab; 
+  font-weight: 600;
+}
+
+.MuiInputLabel-root.Mui-focused {
+  color: #273a8a;
+}
